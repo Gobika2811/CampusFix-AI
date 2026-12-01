@@ -1,4 +1,0 @@
-test content
-ai-model-python run.py
-backend-npm run dev
-frontend-npm run dev
