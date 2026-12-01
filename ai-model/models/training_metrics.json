@@ -1,0 +1,24 @@
+{
+  "architecture": "MobileNetV2 Deep Feature Pipeline",
+  "datasetType": "Authentic Real-World Campus Issues",
+  "trainingTimestamp": "2026-09-01T15:39:36Z",
+  "trainingSamples": 188,
+  "validationSamples": 28,
+  "numClasses": 10,
+  "accuracy": 0.8929,
+  "precision": 0.9714,
+  "recall": 0.8929,
+  "f1Score": 0.9161,
+  "classes": [
+    "Broken Fan",
+    "Broken Light",
+    "Water Leakage",
+    "Damaged Furniture",
+    "Dustbin Overflow",
+    "Damaged Door",
+    "Damaged Pathway",
+    "Electrical Issue",
+    "Washroom Issue",
+    "Other"
+  ]
+}
